@@ -16,9 +16,9 @@
 </p>
 
 <p align="center">
-  Deep linking, attribution, analytics and engagement for mobile apps, on your own servers.
+  Self-hosted deep linking, analytics, push and in-app messaging for mobile apps, on your own servers.
   <br />
-  One open-source platform instead of Branch, AppsFlyer, Amplitude, Braze and OneSignal.
+  One open-source platform instead of Branch, Countly, Braze and OneSignal — without sending user data to ad networks.
 </p>
 
 <p align="center">
@@ -36,7 +36,7 @@
 
 ## What is Grovs?
 
-Grovs does what an MMP does (deep links, install attribution, campaign analytics) without sharing your users' data with ad networks. No ad-network partnerships, no cross-app tracking, no probabilistic fingerprinting. This repository is the backend: the Rails API, link resolver, SDK endpoints, analytics pipeline and background workers.
+Grovs is a self-hosted mobile engagement and deep-linking platform: deep links, owned-channel attribution, analytics, push notifications, in-app messages, journeys and revenue tracking in one SDK, running on your own infrastructure (AWS, Azure, GCP or on-prem). **Grovs is not a paid-ad MMP** — it never sends install or event postbacks to Meta, Google Ads or TikTok, with no cross-app tracking and no probabilistic fingerprinting. This repository is the backend: the Rails API, link resolver, SDK endpoints, analytics pipeline and background workers.
 
 - **Deep Linking** — Short links with deferred deep linking across iOS, Android, and web, including clipboard-assisted matching
 - **Attribution** — Track installs, opens, reinstalls, and referrals back to their source
