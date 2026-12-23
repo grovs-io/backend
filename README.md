@@ -347,6 +347,8 @@ bundle exec kamal deploy
 | Unity | [grovs-io/grovs-unity](https://github.com/grovs-io/grovs-unity) |
 | Web | [grovs-io/grovs-js](https://github.com/grovs-io/grovs-js) |
 
+For AI assistants (Claude Code, Cursor, Windsurf), see the [Grovs MCP server](https://github.com/grovs-io/mcp).
+
 ## Contributing
 
 We welcome contributions! Here's how:
